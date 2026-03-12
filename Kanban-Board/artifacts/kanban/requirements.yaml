@@ -1,0 +1,14 @@
+packages:
+  "@hello-pangea/dnd": "Drag and drop functionality for the Kanban board"
+  "date-fns": "Date manipulation and calendar grid generation"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod integration for forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+  "lucide-react": "Beautiful, consistent icons"
+
+images: []
+
+notes:
+  - "The generated Orval API client uses `customFetch`. I will inject an interceptor into the global `fetch` before the app boots to automatically append the `Authorization: Bearer <token>` header from `localStorage`, satisfying the auth requirement without needing to modify the generated `lib` code."
+  - "The app requires `@hello-pangea/dnd` because it's a maintained fork of `react-beautiful-dnd` that strictly supports React 18+ strict mode."
